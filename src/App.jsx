@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 import TodoList from "./TodoList";
-import RouteParams from "./RouteParams";
+
 
 
 
@@ -22,7 +22,7 @@ function App() {
   return (
     <>
   
-      <RouteParams />
+     
       <TodoList theme={theme} setTheme={setTheme}/>
     </>
   );
