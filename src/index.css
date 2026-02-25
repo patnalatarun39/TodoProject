@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-planner-bg: #FCFAF8;
+  --color-planner-card: #EEEDEC;
+  --color-planner-surface: #DEDDDC;
+  --color-planner-text: #3E3E3E;
+  --color-planner-muted: #838487;
+  --color-planner-accent: #E67A53;
+}
+@custom-variant dark (&:where(.dark, .dark *));
